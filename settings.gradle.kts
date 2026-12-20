@@ -15,3 +15,4 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "VirtualMouse"
+include(":app")
